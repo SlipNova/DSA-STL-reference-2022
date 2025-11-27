@@ -1,0 +1,11 @@
+pointers - variables that store address of other variables
+
+int a;
+int *p; p is not a pointer variable that points to an integer, so p is a varaible that stores address of an integer
+
+Now to store address of a we need to find its address
+address of a is given by &a
+if we write 
+p = &a;
+Now p points to a, now if i print p the output would be address of a
+if we print *p then it will give us the values of at address &p, this is called dereferencing

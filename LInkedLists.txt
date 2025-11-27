@@ -1,0 +1,43 @@
+List
+1. Store a given number of elements of a given data type.
+2. We should be able to write and modify element at a postion.
+3. Read element at a position.
+4. Empty list has a size of 0.
+5. insert, remove, count, read/modify, element at a position, specefic data type.
+
+Time complexity for operation
+Access - Read/write elements at an index O(1)
+Insert - O(n)
+Removing - O(n)
+Add an element - O(n)
+
+good thing is we can acess elements at constant time 
+a lost of memory is not used.
+using arrays is not good because a lot of memory is not used.
+Is there a data structure that gives us a dynamic list and use the memory more efficiently.
+
+This data structure is linked list.
+
+                          Array          vs         LinkedList
+
+1 cost of acessing        constant time             avg - O(n) 
+
+2 memory requirement      fixed size                no used memory, extra memory for pointer variables
+if the data part for the list is very big than linked list would be better in memroy management
+also for arrayt memeory may not be available for one big block but may be available as fragements of little non contigous blocks
+
+3 cost of inserting an element-
+at the beginning in array we have have to shift each element by one , so O(n)
+for linked list inserting an element in the beginning will be O(1)
+at the end for array it will be O(1) if not full if full the O(n)
+for inserting at the end of linked list will be O(n)
+for inserting in the middle of array it will be O(n), it will be the same for Linked list
+for deleting in the middle it will be O(n) for both again
+
+4 ease of use -
+array is must easier to use and implement than linked list
+
+So far we have talked about nodes just which store the address of the next nodes.
+we can do better
+we can create a linked list which are traversible in both directions
+such linked list is call doubly linkedlist

@@ -1,0 +1,61 @@
+Yeah so tree is just nodes with edges with a one node from which you can reach every node, also you should be able to move in only one direction
+It is ususally used to organize heirarchial data
+consider for example a binary tree
+The main node is referred as the root node
+
+Deapth         : of a node x is referred to as the lenght of path from root to x, or number of edges in path from root to x
+Height         : of a node x is referred to as the number of edges in the longest path from x to a leaf
+Leaf node      : it is a node which doens't have a child
+Height of tree : it is defined as the height of root node
+
+BINARY TREE
+a tree in which each node can have atmost 2 children
+
+Struct Node {
+    int data;
+    Node* left;
+    Node* right;
+};
+
+max node at level i is 2^i
+
+Complete Binary tree : all levels except possibly the last are completely filled and all nodes are as left as possible
+
+we can implement binary tree using -
+1. dynamically created nodes
+2. arrays
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

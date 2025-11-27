@@ -1,0 +1,8 @@
+Well its just a queue, with first in and first out there is nothing more to it.
+It can be implemented using a array/vector or a LinkedList
+It comes with generally 4 functions
+1. push()
+2. pop()
+3. isempty()
+4. front()
+that is all it is there is nothing more to it
